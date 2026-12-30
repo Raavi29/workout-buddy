@@ -1,9 +1,8 @@
-# MERN Stack — Workout Buddy (capstone, Task 35)
+# Workout Buddy
 
-A full MERN CRUD app: list your workouts, add new ones, delete them. It's the
-course's capstone, built exactly to the brief — **Express + Mongoose** backend,
-**React** frontend with **Context + useReducer** state, and proper validation
-error handling.
+A workout log: add a workout, see your list, delete what you don't need. Built
+with the MERN stack: an **Express + Mongoose** API and a **React** frontend that
+keeps its state with **Context + useReducer**.
 
 ```
 workout-buddy/
@@ -11,9 +10,9 @@ workout-buddy/
 └── frontend/   # React app (Vite)
 ```
 
-## The clever bit: it runs with or without MongoDB
+## It runs with or without MongoDB
 
-The brief uses MongoDB Atlas. To make the API **testable on any machine with no
+The real database is MongoDB Atlas. To make the API **testable on any machine with no
 database**, the backend talks to a small *store* interface with two
 implementations:
 
@@ -79,10 +78,11 @@ backend on port 4000, so start the backend first.
 
 - The **backend** is complete and fully tested (7 passing tests over the real
   Express app).
-- The **frontend** is complete React source and **compiles with a real Vite
-  production build**. Seeing it live in a browser needs `npm run dev` on your
-  machine (this study build is headless).
+- The **frontend** builds with Vite, and adding and deleting a workout has been
+  checked in a browser against the in-memory API.
 - Swapping to MongoDB Atlas needs your own free Atlas cluster and a connection
   string in `.env` — no account details are stored in this repo.
 
-Nothing is submitted anywhere; the data is whatever you type in.
+## About this repo
+
+This is a worked project based on a Tutedude course, and I am still studying it. It is coursework, not original research, and nothing here was submitted to the course.
