@@ -1,6 +1,6 @@
 import { createContext, useReducer } from 'react';
 
-// Global state for workouts, using Context + useReducer (the brief's requirement).
+// Global state for workouts, using Context + useReducer.
 export const WorkoutsContext = createContext();
 
 // The reducer is a pure function: given the current state and an action,

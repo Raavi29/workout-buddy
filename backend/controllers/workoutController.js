@@ -1,6 +1,5 @@
 // Controllers hold the request-handling logic. They talk to the active store
-// and return proper status codes + JSON, including validation errors (mandatory
-// per the brief).
+// and return proper status codes + JSON, including validation errors.
 const store = require('../store');
 
 // GET /api/workouts  → all workouts, newest first

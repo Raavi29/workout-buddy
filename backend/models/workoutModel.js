@@ -1,4 +1,4 @@
-// Mongoose model — the schema the brief asks for.
+// Mongoose model for one workout.
 // Used when the app connects to MongoDB (STORE unset or "mongo").
 const mongoose = require('mongoose');
 
